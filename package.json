@@ -1,0 +1,9 @@
+{
+  "name": "crumb-and-co",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check.js",
+    "build": "node scripts/build.js"
+  }
+}
