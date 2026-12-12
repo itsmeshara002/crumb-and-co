@@ -79,7 +79,6 @@ npm ci
 npm run check
 npm run build
 
-
 The generated production website is available in the dist/ directory.
 
 Deployment Status
